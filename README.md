@@ -1,4 +1,4 @@
-Voici le README complet :
+Voici le README complet de comment lancer les deux application :
 
 ````markdown
 # Application Film Aimene Hamidechi
